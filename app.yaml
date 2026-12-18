@@ -1,0 +1,10 @@
+command:
+  - python
+  - -m
+  - streamlit
+  - run
+  - app.py
+
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: f5dd5b2121a77791
